@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LegacyGpsSender</string>
+    <string name="permission_denied">沒權限無法送 GPS</string>
+</resources>
