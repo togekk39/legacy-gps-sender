@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="rate_options">
+        <item>1</item>
+        <item>2</item>
+        <item>5</item>
+    </string-array>
+</resources>
