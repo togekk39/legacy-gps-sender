@@ -66,6 +66,6 @@ object NmeaBuilder {
         for (char in sentenceBody) {
             checksum = checksum xor char.code
         }
-        return "$$sentenceBody*${String.format(Locale.US, "%02X", checksum)}\r\n"
+        return "\$${sentenceBody}*${String.format(Locale.US, "%02X", checksum)}\r\n"
     }
 }
